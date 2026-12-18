@@ -1,5 +1,11 @@
 # rustypaper
 
+[![PyPI](https://img.shields.io/pypi/v/rustypaper.svg)](https://pypi.org/project/rustypaper/)
+[![crates.io](https://img.shields.io/crates/v/rustypaper.svg)](https://crates.io/crates/rustypaper)
+[![docs.rs](https://img.shields.io/docsrs/rustypaper)](https://docs.rs/rustypaper)
+[![CI](https://github.com/pgarrett-scripps/rustypaper/actions/workflows/ci.yml/badge.svg)](https://github.com/pgarrett-scripps/rustypaper/actions/workflows/ci.yml)
+[![License: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue.svg)](#license)
+
 **Turn research PDFs into readable text and structured data.**
 
 Rustypaper converts scientific papers to Markdown, plain text, JSON, or Typst. Use it to
